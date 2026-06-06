@@ -1,0 +1,20 @@
+body{
+    font-family: Arial;
+    margin:40px;
+}
+
+textarea{
+    width:400px;
+    height:100px;
+}
+
+button{
+    padding:10px 20px;
+    margin-top:10px;
+}
+
+.note{
+    background:#f2f2f2;
+    padding:10px;
+    margin:10px 0;
+}
